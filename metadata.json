@@ -1,0 +1,5 @@
+{
+  "name": "Bedrock v7: Open Epistemic Network",
+  "description": "A web platform that doesn't just share information, but shares the reasoning about information. Bedrock v7 acts as a public peer-review engine, using AI to deconstruct claims, evaluate arguments, and identify logical fallacies.",
+  "requestFramePermissions": []
+}
